@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zodzo Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Zodzo Data Shop</h1>
+  <select id="currency" onchange="switchCurrency()">
+    <option value="TZS">TZS</option>
+    <option value="USD">USD</option>
+  </select>
+  <a href="login.html">Login</a>
+</header>
+
+<section class="plans">
+  <div class="card">
+    <h2>5GB</h2>
+    <p class="price" data-tzs="12000">TZS 12,000</p>
+    <button onclick="addCart('5GB',12000)">Add</button>
+  </div>
+
+  <div class="card">
+    <h2>8GB</h2>
+    <p class="price" data-tzs="18000">TZS 18,000</p>
+    <button onclick="addCart('8GB',18000)">Add</button>
+  </div>
+
+  <div class="card">
+    <h2>10GB</h2>
+    <p class="price" data-tzs="22000">TZS 22,000</p>
+    <button onclick="addCart('10GB',22000)">Add</button>
+  </div>
+</section>
+
+<h3>🛒 Cart</h3>
+<ul id="cart"></ul>
+<button onclick="checkout()">Checkout</button>
+
+<h3>Payment</h3>
+<input placeholder="Phone Number"><br>
+<select>
+<option>M-Pesa</option>
+<option>Airtel Money</option>
+<option>PayPal</option>
+</select><br>
+<button onclick="alert('Payment Submitted')">Pay</button>
+
+<script src="script.js"></script>
+</body>
+</html>
